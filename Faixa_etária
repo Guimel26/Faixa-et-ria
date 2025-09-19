@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>EXERCÍCO 4</h1>
+<script>
+    function verificarFaixaEtaria(anoNascimento) {
+    const anoAtual = new Date().getFullYear();
+    const idade = anoAtual - anoNascimento;
+
+    if (idade <= 12) {
+        return "Criança";
+    } else if (idade >= 13 && idade <= 18) {
+        return "Jovem";
+    } else if (idade >= 19 && idade <= 59) {
+        return "Adulto";
+    } else {
+        return "Idoso";
+    }
+}
+
+const anoNascimento = parseInt(prompt("Digite o seu ano de nascimento:"));
+
+const faixaEtaria = verificarFaixaEtaria(anoNascimento);
+
+alert(`Você é considerado: ${faixaEtaria}`);
+</script>
+    
+</body>
+</html>
+
+
